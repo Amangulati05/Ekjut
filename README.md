@@ -1,17 +1,38 @@
-# login_backend
+# Health Assistance Application
 
-A new Flutter project.
+A Flutter mobile application that helps users quickly find nearby hospitals, 
+ambulance numbers, and check doctor availability in real-time using location services.
 
-## Getting Started
+#  Key Features
 
-This project is a starting point for a Flutter application.
+-  Find Nearest Hospital** - Uses GPS to locate hospitals closest to you
+-  Ambulance Contact** - Quick access to ambulance numbers for emergency response
+-  Doctor Availability** - Check if doctors are present in hospitals before visiting
+- **Real-time Data** - Firebase integration for instant updates
+- **Responsive UI** - Works smoothly on iOS and Android
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Frontend:** Flutter & Dart
+- **Backend:** Firebase (Firestore, Realtime Database)
+- **Location Services:** Google Maps API / GPS
+- **Authentication:** Firebase Auth
+- **Hosting:** Firebase
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-"# fg" 
+# Use Cases
+
+✅ Emergency situations - Find ambulance instantly  
+✅ Check doctor availability before hospital visit  
+✅ Locate nearest medical facilities  
+✅ Real-time hospital information  
+
+# Quick Start
+
+### Prerequisites
+- Flutter SDK (v3.0+)
+- Firebase account
+- Android Studio / Xcode
+
+### Installation
+
+```bash
